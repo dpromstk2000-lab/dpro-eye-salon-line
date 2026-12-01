@@ -91,12 +91,12 @@ a{color:inherit}.page{width:min(1140px,calc(100% - 24px));margin:0 auto;padding:
 const CONFIG = {
   "systemName": "DPRO まつげ・眉サロン LINE",
   "pageTitle": "DPRO まつげ・眉サロン LINE｜公開操作デモ・画面一覧",
-  "heroCopy": "LINE予約から、まつげ・眉専用カルテ、施術前後写真、次回来店フォローまで。前回の仕上がりを次の施術へつなぐ流れを確認できます。",
+  "heroCopy": "LINE予約から、まつげ・眉専用カルテ、施術前後写真見本、再来店フォローまで。架空データによる操作DEMOです。",
   "officialUrl": "https://dpromstk2000-lab.github.io/dpro-line-systems-site/lp-eye.html",
-  "primaryDemoUrl": "index.html?demo=1",
-  "notice": "公開デモでは実在する氏名・電話番号、目元や肌の状態、アレルギー・健康情報、実在人物の施術写真を入力・アップロードしないでください。必ず架空データを使用してください。",
-  "screenIntro": "01でLINE予約を作り、02で予約確認・変更・再予約、03–04の店舗iPadで専用カルテと施術写真、05でオーナー管理を確認します。",
-  "journeyIntro": "予約情報とデザイン・写真をつなげ、再現性と次回来店提案まで確認する順番です。",
+  "primaryDemoUrl": "owner-demo.html?view=dashboard",
+  "notice": "公開DEMOはすべて架空データ専用・画面内の模擬処理です。管理コード1234。本番API・DB・LINE送信・実予約には接続せず、再読み込みで初期化されます。実在する氏名・電話・健康情報・写真を入力しないでください。",
+  "screenIntro": "お客様予約・予約確認・店舗iPad相当の施術進行・オーナー管理を、共通の独立DEMOで体験できます。同じタブ内で左メニューを切り替えると架空データが反映されます。実際の役割認証ではありません。",
+  "journeyIntro": "同じタブの左メニューで予約、施術進行、カルテ、写真見本、次回来店を順に体験します。別タブではデータを共有しません。",
   "adminCode": "1234",
   "quickInfo": [
     {
@@ -105,25 +105,25 @@ const CONFIG = {
     },
     {
       "label": "ADMIN CODE",
-      "text": "店舗側デモ管理コード：1234"
+      "text": "すべての模擬画面：管理DEMOコード1234（メール登録不要）"
     },
     {
       "label": "SCREEN STRUCTURE",
-      "text": "4画面で5つの業務ステップを確認"
+      "text": "共通DEMOの4つの入口・同一タブ内で業務画面切替"
     }
   ],
   "screens": [
     {
       "step": "01 / LINE BOOKING",
       "title": "お客様用\nLINE予約",
-      "description": "まつげ・眉メニュー、担当、日時を選択し、来店予約を作成します。",
+      "description": "架空会員・単一メニュー・担当・30分枠の予約を模擬体験。",
       "tags": [
         "LINE予約",
         "30分枠",
         "担当選択"
       ],
-      "note": "最初にここから。デモ表示で架空の予約内容を使用してください。",
-      "url": "index.html?demo=1",
+      "note": "単一メニューの架空予約。実LINE認証・複数メニューは模擬対象外。",
+      "url": "owner-demo.html?view=customer",
       "cta": "LINE予約を開く",
       "officialUrl": "https://dpromstk2000-lab.github.io/dpro-line-systems-site/lp-eye.html"
     },
@@ -136,22 +136,22 @@ const CONFIG = {
         "変更",
         "再予約"
       ],
-      "note": "01の予約後に確認すると、お客様側の継続利用が分かります。",
-      "url": "member.html?demo=1",
+      "note": "架空会員の予約確認・変更・キャンセル申請・再予約。",
+      "url": "owner-demo.html?view=member",
       "cta": "予約確認を開く",
       "officialUrl": "https://dpromstk2000-lab.github.io/dpro-line-systems-site/lp-eye.html"
     },
     {
       "step": "03–04 / SALON IPAD + CARTE",
-      "title": "店舗iPad\n施術進行・専用カルテ・写真",
-      "description": "来店から施術進行を更新し、まつげ・眉専用カルテと施術前後写真を同じ店頭画面で確認します。",
+      "title": "店舗iPad相当\n施術進行・専用カルテ・写真見本",
+      "description": "来店から施術進行を更新し、専用カルテ・施術前後の架空イラストを確認します。",
       "tags": [
         "施術進行",
         "専用カルテ",
         "施術前後写真"
       ],
-      "note": "デモ管理コード：1234。03「施術進行」と04「カルテ・写真」は同じiPad画面内の連続業務です。実在人物の写真は使用しないでください。",
-      "url": "owner-ipad.html?demo=1",
+      "note": "iPad相当のレスポンシブ管理画面で施術進行。顧客・カルテ・写真見本は左メニューから。",
+      "url": "owner-demo.html?view=reservations",
       "cta": "店舗iPadを開く",
       "officialUrl": "https://dpromstk2000-lab.github.io/dpro-line-systems-site/lp-eye.html"
     },
@@ -164,9 +164,9 @@ const CONFIG = {
         "予約管理",
         "次回来店"
       ],
-      "note": "デモ管理コード：1234。公開デモの架空データだけを使用してください。",
-      "url": "owner.html?demo=1",
-      "cta": "オーナー画面を開く",
+      "note": "管理DEMOコード1234。予約、カレンダー、顧客、店舗設定、スタッフ、再来店、SYSTEM CHECK。",
+      "url": "owner-demo.html?view=dashboard",
+      "cta": "オーナーDEMOを開く",
       "officialUrl": "https://dpromstk2000-lab.github.io/dpro-line-systems-site/lp-eye.html"
     }
   ],
