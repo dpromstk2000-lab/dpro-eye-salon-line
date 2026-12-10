@@ -10,10 +10,13 @@
 :root{--bg:#F7F3EF;--surface:#fff;--soft:#F2EAE5;--accent:#A86F7D;--dark:#6F4C55;--text:#2F2B2C;--muted:#6E6567;--border:#DED1CA;--ok:#64745F;--warn:#A96F32;--ng:#A14E55;font-family:system-ui,-apple-system,"Segoe UI","Noto Sans JP",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-size:17px;line-height:1.65}.page{width:min(1000px,calc(100% - 24px));margin:0 auto;padding:20px 0 45px}.head,.panel{border:1px solid var(--border);border-radius:20px;background:#fff;box-shadow:0 12px 34px rgba(78,53,61,.07)}.head{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:20px}.panel{padding:20px;margin-top:14px}.brand{margin:0;color:var(--dark);font-size:12px;font-weight:900;letter-spacing:.12em}h1{margin:2px 0 0;font-size:30px}h2{margin:0 0 5px;font-size:23px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}label{display:block;font-weight:850}input,select{width:100%;min-height:52px;margin-top:6px;padding:9px 12px;border:2px solid var(--border);border-radius:12px;background:#fff;font:inherit}.full{grid-column:1/-1}.row{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.btn,a.btn{display:inline-flex;min-height:50px;align-items:center;justify-content:center;padding:9px 16px;border:0;border-radius:12px;text-decoration:none;font:inherit;font-weight:900;cursor:pointer}.primary{color:#fff;background:var(--accent)}.secondary{color:var(--dark);background:var(--soft)}.danger{color:#fff;background:var(--ng)}.status{padding:12px 14px;border-radius:12px;background:var(--soft);color:var(--muted);font-weight:800}.status.ok{background:#E7EFE4;color:#40513B}.status.ng{background:#F7E6E7;color:#7E343A}.list{display:grid;gap:9px;margin-top:12px}.item{display:grid;grid-template-columns:140px 1fr auto;gap:12px;align-items:center;padding:14px;border:1px solid var(--border);border-radius:14px}.item strong{color:var(--dark)}.badge{display:inline-flex;padding:3px 8px;border-radius:99px;background:var(--soft);font-size:13px;font-weight:900}.empty{padding:18px;border:1px dashed var(--border);border-radius:13px;color:var(--muted);text-align:center}.login{display:grid;grid-template-columns:1fr auto;gap:9px;align-items:end}.special{display:none}.special.show{display:grid}@media(max-width:700px){.head{align-items:stretch;flex-direction:column}.grid,.login{grid-template-columns:1fr}.full{grid-column:auto}.item{grid-template-columns:1fr}.page{width:min(100% - 14px,1000px);padding-top:8px}}
 </style>
+<link rel="stylesheet" href="./eye-support-r13c.css">
 </head>
 <body>
 <main class="page">
-<header class="head"><div><p class="brand">DPRO EYE SALON LINE</p><h1>臨時休業・特別営業</h1><div class="muted">通常定休日とは別に、店舗全体の例外営業日を設定します。</div></div><a id="back" class="btn secondary" href="./settings.html">店舗設定へ戻る</a></header>
+<header class="head"><div><p class="brand">DPRO EYE SALON LINE</p><h1>臨時休業・特別営業</h1><div class="muted">通常定休日とは別に、店舗全体の例外営業日を設定します。</div></div><a id="back" class="btn secondary" href="./settings.html">店舗設定へ戻る</a>
+<button id="eye-support-entry" type="button" data-role="owner" >操作サポート</button>
+</header>
 <section class="panel">
 <h2>管理コード</h2>
 <div class="login"><label>管理コード<input id="adminCode" type="password" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="管理コード"></label><button id="load" class="btn primary" type="button">設定を開く</button></div>
@@ -52,5 +55,6 @@
   $("type").addEventListener("change",typeUi);$("load").addEventListener("click",load);$("reload").addEventListener("click",load);$("save").addEventListener("click",save);typeUi();if(isDemo)load();
 })();
 </script>
+<script src="./eye-support-r13c.js"></script>
 </body>
 </html>

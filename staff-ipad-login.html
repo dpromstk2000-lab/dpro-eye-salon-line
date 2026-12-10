@@ -12,6 +12,7 @@
 .card{width:min(560px,100%);padding:30px;border:1px solid var(--border);border-radius:22px;background:rgba(255,255,255,.98);box-shadow:0 15px 40px rgba(78,53,61,.10)}
 .brand{margin:0 0 5px;color:var(--dark);font-size:13px;font-weight:900;letter-spacing:.12em}h1{margin:0;font-size:32px}.lead{color:var(--muted)}label{display:block;margin-top:14px;font-weight:850}input{width:100%;min-height:54px;margin-top:6px;padding:10px 13px;border:2px solid var(--border);border-radius:13px;font:inherit}.row{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.btn{min-height:52px;padding:10px 18px;border:0;border-radius:13px;font:inherit;font-weight:900;cursor:pointer}.primary{color:#fff;background:var(--accent)}.secondary{color:var(--dark);background:var(--soft)}.status{margin-top:14px;padding:13px 15px;border-radius:12px;background:var(--soft);color:var(--muted);font-weight:800}.status.ok{background:#E7EFE4;color:#40513B}.status.ng{background:#F7E6E7;color:#7E343A}.demo{margin-top:15px;padding:13px;border:1px solid #E5D09A;border-radius:12px;background:#FFF6E2;color:#725013;font-weight:750}small{display:block;color:var(--muted);margin-top:10px}
 </style>
+<link rel="stylesheet" href="./eye-support-r13c.css">
 </head>
 <body>
 <main class="card">
@@ -24,6 +25,7 @@
 <div class="row">
 <button id="login" class="btn primary" type="button">店舗iPadを開く</button>
 <button id="clear" class="btn secondary" type="button">認証情報を削除</button>
+<button id="eye-support-entry" type="button" data-role="staff">操作サポート</button>
 </div>
 <div id="status" class="status">スタッフコードとPINを入力してください。</div>
 <small>PINはブラウザへ保存しません。認証後のスタッフセッションだけをこのタブ内に保持します。</small>
@@ -65,5 +67,6 @@
   if(isDemo){$("demoBox").hidden=false;$("staffCode").value="staff02";$("staffPin").value="2345"}
 })();
 </script>
+<script src="./eye-support-r13c.js"></script>
 </body>
 </html>

@@ -899,6 +899,7 @@
       .detail-header { grid-template-columns:1fr; }
     }
   </style>
+<link rel="stylesheet" href="./eye-support-r13c.css">
 </head>
 <body>
   <section id="loginScreen" class="login-screen">
@@ -960,6 +961,8 @@
           営業前最終検査
         </a>
         <button id="logoutButton" type="button">管理コードを削除</button>
+<button id="eye-support-entry" type="button" data-role="owner" >操作サポート</button>
+
       </div>
     </aside>
 
@@ -3607,5 +3610,6 @@
       if (isDemo || storedCode) login();
     })();
   </script>
+<script src="./eye-support-r13c.js"></script>
 </body>
 </html>

@@ -320,6 +320,8 @@
   const page = location.pathname.split("/").pop() || "index.html";
   if (!supported.has(page)) return;
   document.addEventListener("DOMContentLoaded", () => {
+    // R13C: unified entry owns operation support; retain legacy runtime for unmodified pages.
+    if (document.getElementById("eye-support-entry")) return;
     if (document.getElementById("dproTutorialRuntime")) return;
     const script = document.createElement("script");
     script.id = "dproTutorialRuntime";

@@ -624,6 +624,7 @@
       .slot-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
     }
   </style>
+<link rel="stylesheet" href="./eye-support-r13c.css">
 </head>
 <body>
   <main class="wrap">
@@ -955,7 +956,9 @@
     <div class="footer-links">
       <a id="memberLink" href="./member.html">予約確認・変更</a>
       <a id="systemCheckLink" href="./system-check.html?demo=1">システムチェック</a>
-    </div>
+
+<button id="eye-support-entry" type="button" data-role="customer" >操作サポート</button>
+</div>
   </main>
 
   <div id="toast" class="toast" role="alert" aria-live="assertive"></div>
@@ -2088,5 +2091,6 @@
       initialize();
     })();
   </script>
+<script src="./eye-support-r13c.js"></script>
 </body>
 </html>

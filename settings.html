@@ -537,6 +537,7 @@
       .summary-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
     }
   </style>
+<link rel="stylesheet" href="./eye-support-r13c.css">
 </head>
 <body>
   <section id="loginScreen" class="login-screen">
@@ -620,7 +621,9 @@
         <button type="button" data-section="staff">スタッフ</button>
         <button type="button" data-section="menus">メニュー・料金</button>
         <button type="button" data-section="resources">施術席</button>
-      </nav>
+
+<button id="eye-support-entry" type="button" data-role="owner" >操作サポート</button>
+</nav>
 
       <div class="content">
         <section id="sectionShop" class="section active">
@@ -2530,5 +2533,6 @@
       if (isDemo || stored) login();
     })();
   </script>
+<script src="./eye-support-r13c.js"></script>
 </body>
 </html>
